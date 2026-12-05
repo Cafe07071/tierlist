@@ -1,2 +1,0 @@
-# tierlist
-Tierlist Leaderboard
